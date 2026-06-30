@@ -1,0 +1,6 @@
+{
+  "name": "BBC Sport World Cup Hub",
+  "description": "A high-fidelity, interactive World Cup Hub with real-time news, match reports, standings, polls, and highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
